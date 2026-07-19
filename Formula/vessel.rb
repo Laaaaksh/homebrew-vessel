@@ -1,15 +1,15 @@
 class Vessel < Formula
   desc "Keyboard-driven terminal UI for Apple's native Mac containers"
   homepage "https://github.com/Laaaaksh/vessel"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/Laaaaksh/vessel/releases/download/v0.1.0/vessel-darwin-arm64.tar.gz"
-    sha256 "58f63c4ca3348fc19ff7d98a6673a3e687b47c31d9b78d5ed1bca753830da3c0"
+    url "https://github.com/Laaaaksh/vessel/releases/download/v0.1.1/vessel-darwin-arm64.tar.gz"
+    sha256 "749d27c6f6bac5548b7d98018540b308639c5c82df54164d05bb2def4055e3d8"
   else
-    url "https://github.com/Laaaaksh/vessel/releases/download/v0.1.0/vessel-darwin-amd64.tar.gz"
-    sha256 "d9288855460f2a7f66aae5dc0e6447a9618aae67928746b797c9c51528c1f9e5"
+    url "https://github.com/Laaaaksh/vessel/releases/download/v0.1.1/vessel-darwin-amd64.tar.gz"
+    sha256 "59c2dbc9657422d31f41a99e78efaf5d704f739685fa9da0c671aad8b54cc584"
   end
 
   def install
